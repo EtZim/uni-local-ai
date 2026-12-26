@@ -1,0 +1,2 @@
+# Optional: text extraction from PDFs, not OCR.
+pypdf>=5,<7

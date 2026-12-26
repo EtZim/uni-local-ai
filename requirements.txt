@@ -1,0 +1,11 @@
+# Versions used in the validated Windows x64 runtime (Python 3.13).
+numpy==2.5.5
+PySide6-Essentials==6.12.1
+shiboken6==6.12.1
+sounddevice==0.5.6
+vosk==0.3.45
+sherpa-onnx==1.13.8
+webrtcvad-wheels==2.0.14.post1
+pywebrtc-audio==0.2.0
+# Used only to verify and unpack the official llama.app distribution.
+zstandard>=0.23,<1

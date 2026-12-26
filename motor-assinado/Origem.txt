@@ -1,0 +1,21 @@
+Motor oficial llama.cpp, distribuição unificada llama.app.
+Compilação: b13219 (e3473aa5c), Windows x86-64.
+Assinatura Authenticode: Hugging Face, emitida pela cadeia de assinatura da Microsoft.
+Executável original preservado após descompactação.
+
+llama-base.exe: configuração x86_64/cpu/kkkkk
+SHA-256: c0ed686edd1c5653560abd43b78b2bb4958dd052064657eaf3f53af4865e8ab6
+https://huggingface.co/buckets/ggml-org/install.sh/resolve/b13219/x86_64/windows/cpu/kkkkk/llama-app.exe.zst
+
+llama-avx2.exe: configuração x86_64/cpu/ylkkk
+SHA-256: f5dbd87fa45dc92d6f1d838f25e220730e22490b69b6173bb7bd900076b390f8
+https://huggingface.co/buckets/ggml-org/install.sh/resolve/b13219/x86_64/windows/cpu/ylkkk/llama-app.exe.zst
+
+llama-vulkan.exe: configuração x86_64/vulkan/ylkkk (AVX2)
+SHA-256: 4ba77989e44a6d80b0730e4b2a9289013f5a3d34959afb3f3cddc2e2a8624d7f
+https://huggingface.co/buckets/ggml-org/install.sh/resolve/b13219/x86_64/windows/vulkan/ylkkk/llama-app.exe.zst
+
+Código-fonte e licenças:
+https://github.com/ggml-org/llama.cpp/tree/b13219
+https://github.com/ggml-org/llama-install.sh
+Consulte a pasta Licencas.

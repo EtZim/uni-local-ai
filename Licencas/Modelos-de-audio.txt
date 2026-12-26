@@ -1,0 +1,21 @@
+Vosk
+https://alphacephei.com/vosk/models
+
+Whisper
+https://huggingface.co/csukuangfj/sherpa-onnx-whisper-base
+
+Piper
+Consulte o MODEL_CARD do modelo pt_BR-faber-medium, usado na voz original.
+
+Kokoro (opcional)
+O pacote kokoro-int8-multi-lang-v1_0 contém o arquivo LICENSE e o README.md.
+https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models
+https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md
+As amostras em português do Brasil usam pf_dora, pm_alex e pm_santa.
+
+Windows
+O aplicativo consulta as vozes locais usando Windows.Media.SpeechSynthesis.
+Os modelos do Windows permanecem no sistema. A pasta Amostras contém
+somente arquivos WAV com uma frase de teste gerada por cada voz.
+
+As bibliotecas Python mantêm suas licenças nos metadados dos pacotes.
